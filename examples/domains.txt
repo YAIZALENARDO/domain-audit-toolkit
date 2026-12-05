@@ -1,0 +1,4 @@
+# Replace with domains you own or are authorized to check
+example.com
+example.org
+https://www.iana.org/domains/reserved
